@@ -37,14 +37,14 @@ namespace Conexia.Api
             services.AddDbContext<DataContext>(opt => opt.UseInMemoryDatabase("Database"));
             //services.AddDbContextPool<DataContext>(opt => opt.UseSqlServer(Configuration.GetConnectionString("connectionString")));
 
-            // Configurando o serviço de documentação do Swagger
+            // Configurando o serviï¿½o de documentaï¿½ï¿½o do Swagger
             services.AddSwaggerGen(c =>
             {
                 c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
                 {
                     In = ParameterLocation.Header,
                     Description = "Por favor, inseira o token JWT.",
-                    Name = "Autorização",
+                    Name = "Autorizaï¿½ï¿½o",
                     Type = SecuritySchemeType.Http,
                     BearerFormat = "JWT",
                     Scheme = "bearer"
@@ -55,12 +55,12 @@ namespace Conexia.Api
                 c.SwaggerDoc("v1",
                     new OpenApiInfo
                     {
-                        Title = "Documentação de Apis",
+                        Title = "Documentaï¿½ï¿½o de Apis",
                         Version = "v1.0",
-                        Description = "# Introducão\n Teste para Desenvolvedor Backend, espero que gostem! \n\n\n"
-                                        + "API criada utilizando o padrão REST e o Pattern CQRS. \n\n\n"
-                                        + "# Como usar a API?\n Logo a seguir você encontrará todos os recursos e metódos suportados pela API, sendo que essa página possibilita que você teste os recursos "
-                                        + "e métodos diretamente através dela.\n\n\n# Autenticação\nVocê precisará de um Usuário e Senha para identificar a conta que está realizando solicitações para a API. \n",
+                        Description = "# Introducï¿½o\n Teste para Desenvolvedor Backend, espero que gostem! \n\n\n"
+                                        + "API criada utilizando o padrï¿½o REST e o Pattern CQRS. \n\n\n"
+                                        + "# Como usar a API?\n Logo a seguir vocï¿½ encontrarï¿½ todos os recursos e metï¿½dos suportados pela API, sendo que essa pï¿½gina possibilita que vocï¿½ teste os recursos "
+                                        + "e mï¿½todos diretamente atravï¿½s dela.\n\n\n# Autenticaï¿½ï¿½o\nVocï¿½ precisarï¿½ de um Usuï¿½rio e Senha para identificar a conta que estï¿½ realizando solicitaï¿½ï¿½es para a API. \n",
                         Contact = new OpenApiContact
                         {
                             Name = "Edwin Ramos Camargo"
@@ -106,10 +106,10 @@ namespace Conexia.Api
                 // Valida a assinatura de um token recebido
                 paramsValidation.ValidateIssuerSigningKey = true;
 
-                // Verifica se um token recebido ainda é válido
+                // Verifica se um token recebido ainda ï¿½ vï¿½lido
                 paramsValidation.ValidateLifetime = true;
 
-                // Tempo de tolerância para a expiração de um token
+                // Tempo de tolerï¿½ncia para a expiraï¿½ï¿½o de um token
                 paramsValidation.ClockSkew = TimeSpan.Zero;
             });
 
@@ -145,11 +145,11 @@ namespace Conexia.Api
                 .AllowAnyMethod()
                 .AllowAnyHeader());
 
-            // Ativação Swagger
+            // Ativaï¿½ï¿½o Swagger
             app.UseSwagger();
             app.UseSwaggerUI(c =>
             {
-                c.SwaggerEndpoint("/swagger/v1/swagger.json", "Api de Integração - Version 1.0");
+                c.SwaggerEndpoint("/swagger/v1/swagger.json", "Api de Integraï¿½ï¿½o - Version 1.0");
 
                 c.RoutePrefix = string.Empty;
             });

@@ -1,0 +1,31 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "766393e1-4016-4c70-b084-8e2b237e6d0e": {
+      "ProjectGuid": "766393e1-4016-4c70-b084-8e2b237e6d0e",
+      "DisplayName": "Conexia.InfraStructure.CrossCutting",
+      "ColorIndex": 0
+    },
+    "ea493d8a-1ade-4f5d-9549-71a8d921ee43": {
+      "ProjectGuid": "ea493d8a-1ade-4f5d-9549-71a8d921ee43",
+      "DisplayName": "Conexia.InfraStructure.AntiCorruption",
+      "ColorIndex": 1
+    },
+    "d25be10a-a3d8-4fbf-be61-14fdd61afdb2": {
+      "ProjectGuid": "d25be10a-a3d8-4fbf-be61-14fdd61afdb2",
+      "DisplayName": "Conexia.Domain",
+      "ColorIndex": 2
+    },
+    "b9421c30-43cf-4187-9ddf-248123c10413": {
+      "ProjectGuid": "b9421c30-43cf-4187-9ddf-248123c10413",
+      "DisplayName": "Conexia.InfraStructure.Ioc",
+      "ColorIndex": 3
+    },
+    "f1524732-390b-478b-abcc-4374ccc42642": {
+      "ProjectGuid": "f1524732-390b-478b-abcc-4374ccc42642",
+      "DisplayName": "Conexia.Api",
+      "ColorIndex": 4
+    }
+  },
+  "NextColorIndex": 5
+}

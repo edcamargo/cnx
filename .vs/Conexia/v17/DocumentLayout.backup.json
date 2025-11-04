@@ -1,0 +1,543 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\cnx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|c:\\projetos\\cnx\\conexia.tests\\handlertests\\createuserhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|solutionrelative:conexia.tests\\handlertests\\createuserhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|c:\\projetos\\cnx\\conexia.tests\\commandtests\\createusercommandtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|solutionrelative:conexia.tests\\commandtests\\createusercommandtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|c:\\projetos\\cnx\\conexia.tests\\repositories\\faketemperatureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|solutionrelative:conexia.tests\\repositories\\faketemperatureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|c:\\projetos\\cnx\\conexia.tests\\repositories\\fakerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|solutionrelative:conexia.tests\\repositories\\fakerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|c:\\projetos\\cnx\\conexia.tests\\repositories\\fakeencryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|solutionrelative:conexia.tests\\repositories\\fakeencryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|c:\\projetos\\cnx\\conexia.tests\\querytests\\userqueriestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|solutionrelative:conexia.tests\\querytests\\userqueriestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|c:\\projetos\\cnx\\conexia.tests\\entitytests\\usertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFBEFF47-BB00-4E41-AF0A-7E83B04A6D24}|Conexia.Tests\\Conexia.Tests.csproj|solutionrelative:conexia.tests\\entitytests\\usertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|c:\\projetos\\cnx\\conexia.infrastructure.data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|solutionrelative:conexia.infrastructure.data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|c:\\projetos\\cnx\\conexia.infrastructure.data\\mappings\\usermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|solutionrelative:conexia.infrastructure.data\\mappings\\usermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|c:\\projetos\\cnx\\conexia.infrastructure.data\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|solutionrelative:conexia.infrastructure.data\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|c:\\projetos\\cnx\\conexia.infrastructure.data\\context\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B3088B2-9EE5-4829-94D9-03E5C063F90E}|Conexia.InfraStructure.Data\\Conexia.InfraStructure.Data.csproj|solutionrelative:conexia.infrastructure.data\\context\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\handlers\\userhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\handlers\\userhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\commands\\authenticatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\commands\\authenticatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1524732-390B-478B-ABCC-4374CCC42642}|Conexia.Api\\Conexia.Api.csproj|c:\\projetos\\cnx\\conexia.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1524732-390B-478B-ABCC-4374CCC42642}|Conexia.Api\\Conexia.Api.csproj|solutionrelative:conexia.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1524732-390B-478B-ABCC-4374CCC42642}|Conexia.Api\\Conexia.Api.csproj|c:\\projetos\\cnx\\conexia.api\\controllers\\authorizecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1524732-390B-478B-ABCC-4374CCC42642}|Conexia.Api\\Conexia.Api.csproj|solutionrelative:conexia.api\\controllers\\authorizecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\shared\\contracts\\icommandresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\shared\\contracts\\icommandresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\shared\\contracts\\isecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\shared\\contracts\\isecurity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\shared\\contracts\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\shared\\contracts\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9421C30-43CF-4187-9DDF-248123C10413}|Conexia.InfraStructure.Ioc\\Conexia.InfraStructure.Ioc.csproj|c:\\projetos\\cnx\\conexia.infrastructure.ioc\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9421C30-43CF-4187-9DDF-248123C10413}|Conexia.InfraStructure.Ioc\\Conexia.InfraStructure.Ioc.csproj|solutionrelative:conexia.infrastructure.ioc\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\shared\\genericcommandresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\shared\\genericcommandresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1524732-390B-478B-ABCC-4374CCC42642}|Conexia.Api\\Conexia.Api.csproj|c:\\projetos\\cnx\\conexia.api\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1524732-390B-478B-ABCC-4374CCC42642}|Conexia.Api\\Conexia.Api.csproj|solutionrelative:conexia.api\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\commands\\resetpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\commands\\resetpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\commands\\forgotpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\commands\\forgotpasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|c:\\projetos\\cnx\\conexia.domain\\commands\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25BE10A-A3D8-4FBF-BE61-14FDD61AFDB2}|Conexia.Domain\\Conexia.Domain.csproj|solutionrelative:conexia.domain\\commands\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA493D8A-1ADE-4F5D-9549-71A8D921EE43}|Conexia.InfraStructure.AntiCorruption\\Conexia.InfraStructure.AntiCorruption.csproj|c:\\projetos\\cnx\\conexia.infrastructure.anticorruption\\openweathermap\\temperaturefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA493D8A-1ADE-4F5D-9549-71A8D921EE43}|Conexia.InfraStructure.AntiCorruption\\Conexia.InfraStructure.AntiCorruption.csproj|solutionrelative:conexia.infrastructure.anticorruption\\openweathermap\\temperaturefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 252,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FakeEncryptionService.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Tests\\Repositories\\FakeEncryptionService.cs",
+              "RelativeDocumentMoniker": "Conexia.Tests\\Repositories\\FakeEncryptionService.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Tests\\Repositories\\FakeEncryptionService.cs",
+              "RelativeToolTip": "Conexia.Tests\\Repositories\\FakeEncryptionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-26T18:09:27.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FakeRepository.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Tests\\Repositories\\FakeRepository.cs",
+              "RelativeDocumentMoniker": "Conexia.Tests\\Repositories\\FakeRepository.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Tests\\Repositories\\FakeRepository.cs",
+              "RelativeToolTip": "Conexia.Tests\\Repositories\\FakeRepository.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAkwAcAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-26T18:09:30.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FakeTemperatureService.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Tests\\Repositories\\FakeTemperatureService.cs",
+              "RelativeDocumentMoniker": "Conexia.Tests\\Repositories\\FakeTemperatureService.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Tests\\Repositories\\FakeTemperatureService.cs",
+              "RelativeToolTip": "Conexia.Tests\\Repositories\\FakeTemperatureService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-26T18:09:45.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateUserCommandTests.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Tests\\CommandTests\\CreateUserCommandTests.cs",
+              "RelativeDocumentMoniker": "Conexia.Tests\\CommandTests\\CreateUserCommandTests.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Tests\\CommandTests\\CreateUserCommandTests.cs",
+              "RelativeToolTip": "Conexia.Tests\\CommandTests\\CreateUserCommandTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-26T18:07:58.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateUserHandlerTests.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Tests\\HandlerTests\\CreateUserHandlerTests.cs",
+              "RelativeDocumentMoniker": "Conexia.Tests\\HandlerTests\\CreateUserHandlerTests.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Tests\\HandlerTests\\CreateUserHandlerTests.cs",
+              "RelativeToolTip": "Conexia.Tests\\HandlerTests\\CreateUserHandlerTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-26T18:08:07.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserQueriesTests.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Tests\\QueryTests\\UserQueriesTests.cs",
+              "RelativeDocumentMoniker": "Conexia.Tests\\QueryTests\\UserQueriesTests.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Tests\\QueryTests\\UserQueriesTests.cs",
+              "RelativeToolTip": "Conexia.Tests\\QueryTests\\UserQueriesTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-26T18:08:13.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserTests.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Tests\\EntityTests\\UserTests.cs",
+              "RelativeDocumentMoniker": "Conexia.Tests\\EntityTests\\UserTests.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Tests\\EntityTests\\UserTests.cs",
+              "RelativeToolTip": "Conexia.Tests\\EntityTests\\UserTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-26T18:08:03.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Conexia.InfraStructure.Data\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Conexia.InfraStructure.Data\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwCcAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-01-11T14:27:17.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Conexia.Domain\\Repositories\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-22T18:38:29.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Conexia.InfraStructure.Data\\Migrations\\DataContextModelSnapshot.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeToolTip": "Conexia.InfraStructure.Data\\Migrations\\DataContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-22T19:12:56.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserMap.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Mappings\\UserMap.cs",
+              "RelativeDocumentMoniker": "Conexia.InfraStructure.Data\\Mappings\\UserMap.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Mappings\\UserMap.cs",
+              "RelativeToolTip": "Conexia.InfraStructure.Data\\Mappings\\UserMap.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAwAAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-22T15:43:30.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthenticateCommand.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\AuthenticateCommand.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Commands\\AuthenticateCommand.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\AuthenticateCommand.cs",
+              "RelativeToolTip": "Conexia.Domain\\Commands\\AuthenticateCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:03:58.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserHandler.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Handlers\\UserHandler.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Handlers\\UserHandler.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Handlers\\UserHandler.cs",
+              "RelativeToolTip": "Conexia.Domain\\Handlers\\UserHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEEAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-13T02:27:52.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Context\\DataContext.cs",
+              "RelativeDocumentMoniker": "Conexia.InfraStructure.Data\\Context\\DataContext.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Data\\Context\\DataContext.cs",
+              "RelativeToolTip": "Conexia.InfraStructure.Data\\Context\\DataContext.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAD4vxQAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-01-11T14:26:02.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthorizeController.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Api\\Controllers\\AuthorizeController.cs",
+              "RelativeDocumentMoniker": "Conexia.Api\\Controllers\\AuthorizeController.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Api\\Controllers\\AuthorizeController.cs",
+              "RelativeToolTip": "Conexia.Api\\Controllers\\AuthorizeController.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:03:55.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Api\\Startup.cs",
+              "RelativeDocumentMoniker": "Conexia.Api\\Startup.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Api\\Startup.cs",
+              "RelativeToolTip": "Conexia.Api\\Startup.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-13T02:23:35.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Ioc\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Conexia.InfraStructure.Ioc\\DependencyInjection.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.InfraStructure.Ioc\\DependencyInjection.cs",
+              "RelativeToolTip": "Conexia.InfraStructure.Ioc\\DependencyInjection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwBMAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-13T02:24:50.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GenericCommandResult.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\GenericCommandResult.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Shared\\GenericCommandResult.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\GenericCommandResult.cs",
+              "RelativeToolTip": "Conexia.Domain\\Shared\\GenericCommandResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-13T02:25:17.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Conexia.Api\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Conexia.Api\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAwwCsAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-07T02:47:30.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\Contracts\\ICommand.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Shared\\Contracts\\ICommand.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\Contracts\\ICommand.cs",
+              "RelativeToolTip": "Conexia.Domain\\Shared\\Contracts\\ICommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-13T02:25:22.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICommandResult.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\Contracts\\ICommandResult.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Shared\\Contracts\\ICommandResult.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\Contracts\\ICommandResult.cs",
+              "RelativeToolTip": "Conexia.Domain\\Shared\\Contracts\\ICommandResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-13T02:25:25.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ISecurity.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\Contracts\\ISecurity.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Shared\\Contracts\\ISecurity.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Shared\\Contracts\\ISecurity.cs",
+              "RelativeToolTip": "Conexia.Domain\\Shared\\Contracts\\ISecurity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-09-13T02:27:38.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Commands\\CreateUserCommand.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\CreateUserCommand.cs",
+              "RelativeToolTip": "Conexia.Domain\\Commands\\CreateUserCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:04:10.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UpdateUserCommand.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\UpdateUserCommand.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Commands\\UpdateUserCommand.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\UpdateUserCommand.cs",
+              "RelativeToolTip": "Conexia.Domain\\Commands\\UpdateUserCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:04:20.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Conexia.Domain\\Entities\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:03:20.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ResetPasswordCommand.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\ResetPasswordCommand.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Commands\\ResetPasswordCommand.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\ResetPasswordCommand.cs",
+              "RelativeToolTip": "Conexia.Domain\\Commands\\ResetPasswordCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:04:19.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Dto\\UserDto.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Dto\\UserDto.cs",
+              "RelativeToolTip": "Conexia.Domain\\Dto\\UserDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-08T21:47:03.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ForgotPasswordCommand.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\ForgotPasswordCommand.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Commands\\ForgotPasswordCommand.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\ForgotPasswordCommand.cs",
+              "RelativeToolTip": "Conexia.Domain\\Commands\\ForgotPasswordCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:04:17.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "Conexia.Domain\\Commands\\DeleteUserCommand.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.Domain\\Commands\\DeleteUserCommand.cs",
+              "RelativeToolTip": "Conexia.Domain\\Commands\\DeleteUserCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-10T02:04:13.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TemperatureFacade.cs",
+              "DocumentMoniker": "C:\\Projetos\\cnx\\Conexia.InfraStructure.AntiCorruption\\OpenWeatherMap\\TemperatureFacade.cs",
+              "RelativeDocumentMoniker": "Conexia.InfraStructure.AntiCorruption\\OpenWeatherMap\\TemperatureFacade.cs",
+              "ToolTip": "C:\\Projetos\\cnx\\Conexia.InfraStructure.AntiCorruption\\OpenWeatherMap\\TemperatureFacade.cs",
+              "RelativeToolTip": "Conexia.InfraStructure.AntiCorruption\\OpenWeatherMap\\TemperatureFacade.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-08T21:45:32.966Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

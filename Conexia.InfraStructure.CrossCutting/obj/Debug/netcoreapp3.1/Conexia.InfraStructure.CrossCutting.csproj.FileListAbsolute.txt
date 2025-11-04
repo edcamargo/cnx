@@ -1,0 +1,14 @@
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\bin\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.deps.json
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\bin\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.dll
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\bin\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.pdb
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\bin\Debug\netcoreapp3.1\Conexia.Domain.dll
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\bin\Debug\netcoreapp3.1\Conexia.Domain.pdb
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.csproj.AssemblyReference.cache
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.AssemblyInfoInputs.cache
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.AssemblyInfo.cs
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.csproj.CoreCompileInputs.cache
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.dll
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.pdb
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.CrossCutting.sourcelink.json
+C:\Projetos\cnx\Conexia.InfraStructure.CrossCutting\obj\Debug\netcoreapp3.1\Conexia..F2AABE6D.Up2Date

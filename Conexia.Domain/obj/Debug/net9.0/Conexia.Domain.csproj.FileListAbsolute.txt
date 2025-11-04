@@ -1,0 +1,13 @@
+C:\Projetos\cnx\Conexia.Domain\bin\Debug\net9.0\Conexia.Domain.deps.json
+C:\Projetos\cnx\Conexia.Domain\bin\Debug\net9.0\Conexia.Domain.dll
+C:\Projetos\cnx\Conexia.Domain\bin\Debug\net9.0\Conexia.Domain.pdb
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.csproj.AssemblyReference.cache
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.AssemblyInfoInputs.cache
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.AssemblyInfo.cs
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.csproj.CoreCompileInputs.cache
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.sourcelink.json
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.dll
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\refint\Conexia.Domain.dll
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\Conexia.Domain.pdb
+C:\Projetos\cnx\Conexia.Domain\obj\Debug\net9.0\ref\Conexia.Domain.dll

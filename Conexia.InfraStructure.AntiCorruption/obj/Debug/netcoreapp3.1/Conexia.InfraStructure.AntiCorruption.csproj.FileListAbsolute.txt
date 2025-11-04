@@ -1,0 +1,14 @@
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\bin\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.deps.json
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\bin\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.dll
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\bin\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.pdb
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\bin\Debug\netcoreapp3.1\Conexia.Domain.dll
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\bin\Debug\netcoreapp3.1\Conexia.Domain.pdb
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.csproj.AssemblyReference.cache
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.AssemblyInfoInputs.cache
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.AssemblyInfo.cs
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.csproj.CoreCompileInputs.cache
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.dll
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.pdb
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia.InfraStructure.AntiCorruption.sourcelink.json
+C:\Projetos\cnx\Conexia.InfraStructure.AntiCorruption\obj\Debug\netcoreapp3.1\Conexia..5C76750B.Up2Date
